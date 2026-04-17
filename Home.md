@@ -1,33 +1,30 @@
-# Projektname Wiki
+# Ragebaiters Wiki
 
-Willkommen im Wiki von **Projektname**.
+Willkommen im internen Wiki der **Ragebaiters-Website**.
 
-## Übersicht
+Dieses Wiki dient dazu, die Website, ihre Struktur, das Design, die Teamdarstellung und die wichtigsten Projektinformationen zentral zu dokumentieren. Es ist als Nachschlagewerk für Mitbearbeiter gedacht, damit Inhalte, Aufbau und spätere Änderungen nachvollziehbar bleiben.
 
-Dieses Wiki enthält die wichtigsten Informationen zu Installation, Konfiguration und Nutzung des Projekts.
+## Inhalt dieses Wikis
 
-## Inhalte
+In diesem Wiki findest du unter anderem:
 
-- [[Installation]]
-- [[Konfiguration]]
-- [[Nutzung]]
-- [[FAQ]]
+- einen Überblick über die Website
+- Informationen zum Aufbau der Seiten und Bereiche
+- eine Dokumentation der Teamdarstellung
+- Links zu Social-Media- und Kontaktbereichen
+- Hinweise für spätere Erweiterungen
 
-## Kurzbeschreibung
+## Kurzüberblick
 
-Beschreibe hier in 2–4 Sätzen, was das Repository macht, für wen es gedacht ist und welchen Zweck es erfüllt.
+Die aktuelle Website ist eine statische Teamseite für **die Ragebaiters**.  
+Sie stellt das Team vor, beschreibt kurz die Ausrichtung der Gruppe und bietet Kontakt- sowie Social-Media-Möglichkeiten.
 
-## Features
+## Ziel des Projekts
 
-- Feature 1
-- Feature 2
-- Feature 3
+Die Website soll:
 
-## Schnellstart
-
-```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
-cd REPOSITORY
-```
-
-Weiter geht es unter [[Installation]].
+- die Gruppe nach außen präsentieren
+- neue Besucher schnell abholen
+- das Team übersichtlich vorstellen
+- eine einfache Kontaktmöglichkeit bieten
+- ein modernes, klares und wiedererkennbares Auftreten schaffen
