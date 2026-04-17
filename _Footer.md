@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![die Ragebaiters](https://raw.githubusercontent.com/ragebaiter01/ragebaiters/main/images/banner.png)
+![die Ragebaiters](https://raw.githubusercontent.com/ragebaiter01/ragebaiters/main/images/banner2.png)
 
 **die Ragebaiters** · Est. 2026 · Mayen-Koblenz
 
